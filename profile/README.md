@@ -61,7 +61,6 @@ Next: [create a template](https://docs.oneschema.co/docs/getting-started), [sign
 | [`@oneschema/angular`](https://www.npmjs.com/package/@oneschema/angular) | Angular module |
 | [`@oneschema/vue`](https://www.npmjs.com/package/@oneschema/vue) | Vue plugin |
 | [`@oneschema/filefeeds`](https://www.npmjs.com/package/@oneschema/filefeeds), [`@oneschema/filefeeds-react`](https://www.npmjs.com/package/@oneschema/filefeeds-react) | Legacy FileFeeds embeds (maintenance mode) |
-| [`@oneschema/pdfium-wasm`](https://github.com/oneschema/pdfium-wasm) | PDFium compiled to WebAssembly as an ES module |
 
 Source for the SDKs lives in [oneschema/sdk](https://github.com/oneschema/sdk). Issues and pull requests are welcome; see its [contributing guide](https://github.com/oneschema/sdk/blob/main/CONTRIBUTING.md).
 
@@ -70,6 +69,15 @@ Source for the SDKs lives in [oneschema/sdk](https://github.com/oneschema/sdk). 
 - **REST API:** manage templates, workspaces, imports, and FileFeeds. [API reference](https://docs.oneschema.co/reference/getting-started-with-your-api)
 - **Multi FileFeeds:** connect S3, SFTP, Azure, Google Cloud Storage, SharePoint, or Workday and run validated file pipelines. [Build your first Multi FileFeed](https://docs.oneschema.co/docs/build-your-first-multi-filefeed)
 - **MCP server:** give Claude, Cursor, Codex, Windsurf, or Devin direct access to the API specs at `https://api.oneschema.co/mcp`. [Set it up](https://docs.oneschema.co/docs/mcp-server)
+
+## `$ ls community/`
+
+| Project | What it is |
+| --- | --- |
+| [`valkey-macos-builds`](https://github.com/oneschema/valkey-macos-builds) | Unofficial, OneSchema-sponsored Valkey builds for macOS (arm64 and x86_64), with SHA-256 checksums for use with mise and aqua |
+| [`pdfium-wasm`](https://github.com/oneschema/pdfium-wasm) | PDFium compiled to WebAssembly as an ES module and published on npm as [`@oneschema/pdfium-wasm`](https://www.npmjs.com/package/@oneschema/pdfium-wasm) |
+
+Upstream: [proposed adding official Valkey Linux binaries to aqua's standard registry](https://github.com/aquaproj/aqua-registry/pull/66354).
 
 ## `$ man oneschema`
 
